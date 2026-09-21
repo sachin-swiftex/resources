@@ -6,7 +6,7 @@
   "network": "public",
   "assets": [
     {
-      "contract": null,
+      "contract": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
       "code": "XLM",
       "issuer": null,
       "name": "Stellar Lumens",

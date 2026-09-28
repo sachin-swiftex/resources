@@ -31,6 +31,114 @@
       "domain": "",
       "icon": "https://stellar.myfilebase.com/ipfs/QmSTXU2wn1USnmd5ZypA5zMze259wEPSDP3i8wivyr9qiq",
       "decimals": 7
+    },
+    {
+      "contract": "CCZGLAUBDKJSQK72QOZHVU7CUWKW45OZWYWCLL27AEK74U2OIBK6LXF2",
+      "code": "XTAR",
+      "issuer": null,
+      "name": "Dogstar",
+      "domain":"",
+      "icon": "https://www.dogstarcoin.com/assets/img/dogstarcoin-logo.png",
+      "decimals": 7
+    },
+    {
+      "contract": "CB3TLW74NBIOT3BUWOZ3TUM6RFDF6A4GVIRUQRQZABG5KPOUL4JJOV2F",
+      "code": "USDC",
+      "issuer": null,
+      "name": "USDCoin",
+      "domain":"",
+      "icon": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48/logo.png",
+      "decimals": 7
+    },
+    {
+      "contract": "CDDIA6HYANLPMDKBVQRIIXY3NA6S3TMHZFJUNPMBEJGZ5JSHN3E2TAUI",
+      "code": "XRP",
+      "issuer": null,
+      "name": "Ripple",
+      "domain":"",
+      "icon": "https://static.ultrastellar.com/media/assets/img/4ab58d77-b70f-4a6c-9944-6f273d549cd5.png",
+      "decimals": 7
+    },
+    {
+      "contract": "CBRQHWJDLPYVR4BSVUUWJCZGG4N4FF3CUZKDGRVTE36FAWNEJZEMQRME",
+      "code": "ARST",
+      "issuer": null,
+      "name": "ArgentinePeso",
+      "domain":"",
+      "icon": "https://static.ultrastellar.com/media/assets/img/648754b5-f91d-46c4-97f9-557642976a75.png",
+      "decimals": 7
+    },
+    {
+      "contract": "CDBCM2JWK2ERIE6EAVAZJJW3P25U5S3FLNHJDY72AVSVAVTU4E6NAQ43",
+      "code": "AQUA",
+      "issuer": null,
+      "name": "Aquarius",
+      "domain":"",
+      "icon": "https://static.ultrastellar.com/media/assets/img/1878ee2d-2fd1-4e31-89a7-5a430f1596f8.png",
+      "decimals": 7
+    },
+    {
+      "contract": "CBQDUWBOHS7P4TZIJ3KUPUZQOWMKJC6CQPPFEONSV3BH4X27YVEXWNOT",
+      "code": "EURC",
+      "issuer": null,
+      "name": "EURoCoin",
+      "domain":"",
+      "icon": "https://static.ultrastellar.com/media/assets/img/f8b00dbf-64b3-488f-bcd2-354f29e2cdc8.png",
+      "decimals": 7
+    },
+    {
+      "contract": "CB7ICEHVRIRMF3CF6SIP2C2R3Z4E7WRPATT552QSVLIXZ5RSN6KLUDAE",
+      "code": "BTC",
+      "issuer": null,
+      "name": "Bitcoin",
+      "domain":"",
+      "icon": "https://static.ultrastellar.com/media/assets/img/c3380651-52e5-4054-9121-a438c60a1ec4.png",
+      "decimals": 7
+    },
+    {
+      "contract": "CAFLDVK2REIV6AWNCSTW4HVAGHJNCAROPLTXQYG23VSKL3PSUXEBHYAX",
+      "code": "BRL",
+      "issuer": null,
+      "name": "BrazilianReal",
+      "domain":"",
+      "icon": "https://static.ultrastellar.com/media/assets/img/03e2b3a2-f310-4426-8ff1-ec960b033195.png",
+      "decimals": 7
+    },
+    {
+      "contract": "CADHV5C672FOGEUMCGYO2D6VQME3Y3NAP2FZRYJGA3VMDNOL5NAWQI7R",
+      "code": "UXIV",
+      "issuer": "GCPJFNZAARY3Z2AM7RVXDZDLPOEBT4QHTQXFOFKMZHLV7PPDKE2M67Q6",
+      "name": "uxivax",
+      "domain":"",
+      "icon": "",
+      "decimals": 7
+    },
+    {
+      "contract": "CBSWSTWY2OR7322PIIRU6Q6CY3VMMBBL6GX7TO5JV2M6OS2CG5ZHN7FX",
+      "code": "CYON",
+      "issuer": "GCPJFNZAARY3Z2AM7RVXDZDLPOEBT4QHTQXFOFKMZHLV7PPDKE2M67Q6",
+      "name": "cyonef",
+      "domain":"",
+      "icon": "",
+      "decimals": 7
+    },
+    {
+      "contract": "CBGFKYQJYMZC7HNW7RGQQOUR2LP5HAAQ3MPHDENMBNKBKOEDIWXJADAT",
+      "code": "JAMN",
+      "issuer": "GCPJFNZAARY3Z2AM7RVXDZDLPOEBT4QHTQXFOFKMZHLV7PPDKE2M67Q6",
+      "name": "jamnov",
+      "domain":"",
+      "icon": "",
+      "decimals": 7
+    },
+    {
+      "contract": "CBV3JJ7CJK2J2YEJRM2HPFXT4GKBO574XEEVX6YL725R6CRARXITLDCH",
+      "code": "VEOF",
+      "issuer": "GCPJFNZAARY3Z2AM7RVXDZDLPOEBT4QHTQXFOFKMZHLV7PPDKE2M67Q6",
+      "name": "veofiz",
+      "domain":"",
+      "icon": "",
+      "decimals": 7
     }
   ]
 }

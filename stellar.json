@@ -3,7 +3,7 @@
   "provider": "",
   "description": "",
   "version": "",
-  "network": "public",
+  "network": "testnet",
   "assets": [
     {
       "contract": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
@@ -11,7 +11,7 @@
       "issuer": null,
       "name": "Stellar Lumens",
       "domain": "stellar.org",
-      "icon": "https://stellar.myfilebase.com/ipfs/QmSTXU2wn1USnmd5ZypA5zMze259wEPSDP3i8wivyr9qiq",
+      "icon": "https://ultracapital.xyz/static/images/icons/yXLM.png",
       "decimals": 7
     },
     {
@@ -20,7 +20,7 @@
       "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
       "name": "USD Coin",
       "domain": "centre.io",
-      "icon": "https://stellar.myfilebase.com/ipfs/QmNcfZxs8e9uVyhEa3xoPWCsj3ZogGirtixMEC9Km4Fjm2",
+      "icon": "https://assets-cdn.trustwallet.com/blockchains/arbitrum/assets/0xaf88d065e77c8cC2239327C5EDb3A432268e5831/logo.png",
       "decimals": 7
     },
     {

@@ -15,7 +15,7 @@
       "decimals": 7
     },
     {
-      "contract": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+      "contract": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
       "code": "USDC",
       "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
       "name": "USD Coin",
@@ -24,7 +24,16 @@
       "decimals": 7
     },
     {
-      "contract": "",
+      "contract": "CAQCFVLOBK5GIULPNZRGATJJMIZL5BSP7X5YJVMGCPTUEPFM4AVSRCJU",
+      "code": "USDC",
+      "issuer": "GATALTGTWIOT6BUDBCZM3Q4OQ4BO2COLOAZ7IYSKPLC2PMSOPPGF5V56",
+      "name": "USD Coin (Blend)",
+      "domain": "blend.capital",
+      "icon": "https://assets-cdn.trustwallet.com/blockchains/arbitrum/assets/0xaf88d065e77c8cC2239327C5EDb3A432268e5831/logo.png",
+      "decimals": 7
+    },
+    {
+      "contract": "CBDOPXODNGCUJ22IGVHIYHIOMIBI6Y52DQZSZ6UVHA5BZPZNHJPEZLGX",
       "code": "STAK",
       "issuer": "GCVM2EPORQIRS24VBTXINTSLX2G55BBKIHOBCBG763OJBLJKIHJ7FCG2",
       "name": "STAK Coin",
